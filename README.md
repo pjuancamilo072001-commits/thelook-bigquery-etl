@@ -71,6 +71,16 @@ en cada ejecución.
 - **El fan-out es real:** si se unen pedidos y líneas sin agrupar primero, el ingreso sale en
   USD 15.270.025, un **88 % más** que el valor correcto.
 
+## Dashboard
+
+[Ver el dashboard interactivo en Looker Studio](https://lookerstudio.google.com/reporting/e86fb84d-dff0-4bef-bad0-ba31700214b8)
+
+![Dashboard](docs/img/dashboard.png)
+
+Resumen mensual (pedidos, ingreso neto, ticket medio y % de devoluciones), evolución del
+ingreso neto mes a mes y las 10 categorías con más ingreso. Conectado directamente a las
+tablas `mart_monthly` y `mart_category` de BigQuery.
+
 ## Cómo ejecutarlo
 
 1. Crea un proyecto gratis en [Google Cloud](https://console.cloud.google.com) y abre **BigQuery**
